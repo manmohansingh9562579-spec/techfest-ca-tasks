@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Descent — An Ocean in Six Depths</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="hud">
+  <div class="depth-label">Depth</div>
+  <div class="depth-value mono" id="depth-value">0 m</div>
+  <div class="zone-name" id="zone-name">Surface</div>
+</div>
+<div id="depth-rail"><div class="fill" id="rail-fill"></div><div class="marker" id="rail-marker"></div></div>
+
+<!-- SURFACE -->
+<section class="zone zone-surface" data-zone="Surface" data-depth="0">
+  <div class="layer" data-speed="0.05"><div class="sun"></div></div>
+  <div class="layer" data-speed="0.15"><div class="ripple"></div></div>
+  <div class="layer" data-speed="0.35"><div class="boat">⛵</div></div>
+  <div class="zone-content">
+    <div class="eyebrow">The Descent</div>
+    <h1>Six thousand miles of light,<br>eleven thousand meters of dark.</h1>
+    <p>Scroll to sink through every layer of the open ocean — from sunlit water to the trench floor no light has ever touched.</p>
+    <div class="range">0 m · SEA LEVEL</div>
+  </div>
+</section>
+
+<!-- SUNLIT ZONE -->
+<section class="zone zone-sunlit" data-zone="Sunlight Zone" data-depth="150">
+  <div class="layer" data-speed="0.08"><div class="rays"></div></div>
+  <div class="layer fish-school" data-speed="0.4" id="fish-layer"></div>
+  <div class="zone-content">
+    <div class="eyebrow">Epipelagic</div>
+    <h2>The Sunlight Zone</h2>
+    <p>0–200 m. Warm and blue, this is where plankton bloom and photosynthesis still works — almost every fish you've ever eaten lived here.</p>
+    <div class="range">0 – 200 M</div>
+  </div>
+</section>
+
+<!-- TWILIGHT ZONE -->
+<section class="zone zone-twilight" data-zone="Twilight Zone" data-depth="600">
+  <div class="layer dust" data-speed="0.12" id="dust-layer-1"></div>
+  <div class="layer" data-speed="0.3"><div class="jelly" style="left:18%; top:30%;">🎐</div></div>
+  <div class="layer" data-speed="0.5"><div class="jelly" style="left:70%; top:55%;">🎐</div></div>
+  <div class="zone-content">
+    <div class="eyebrow">Mesopelagic</div>
+    <h2>The Twilight Zone</h2>
+    <p>200–1,000 m. Sunlight fades to a whisper, then nothing. Many creatures here make their own light instead of waiting for the sun's.</p>
+    <div class="range">200 – 1,000 M</div>
+  </div>
+</section>
+
+<!-- MIDNIGHT ZONE -->
+<section class="zone zone-midnight" data-zone="Midnight Zone" data-depth="2500">
+  <div class="layer dust" data-speed="0.1" id="dust-layer-2"></div>
+  <div class="layer" data-speed="0.35">
+    <div class="angler">🐡</div>
+    <div class="lure"></div>
+  </div>
+  <div class="zone-content">
+    <div class="eyebrow">Bathypelagic</div>
+    <h2>The Midnight Zone</h2>
+    <p>1,000–4,000 m. Total darkness, crushing pressure, and near-freezing water. The anglerfish's lure is the only light for miles.</p>
+    <div class="range">1,000 – 4,000 M</div>
+  </div>
+</section>
+
+<!-- ABYSS -->
+<section class="zone zone-abyss" data-zone="Abyssal Zone" data-depth="5000">
+  <div class="layer" data-speed="0.15">
+    <div class="ghost-fish" style="left:22%; top:40%;">🦑</div>
+    <div class="ghost-fish" style="left:65%; top:60%;">🦐</div>
+  </div>
+  <div class="zone-content">
+    <div class="eyebrow">Abyssopelagic</div>
+    <h2>The Abyss</h2>
+    <p>4,000–6,000 m. Pale, translucent life drifts through near-freezing water under pressure that would crush an unprotected human instantly.</p>
+    <div class="range">4,000 – 6,000 M</div>
+  </div>
+</section>
+
+<!-- TRENCH -->
+<section class="zone zone-trench" data-zone="Hadal Trench" data-depth="10994">
+  <div class="layer" data-speed="0.05"><div class="trench-glow"></div></div>
+  <div class="layer" data-speed="0.2"><div class="floor"></div></div>
+  <div class="zone-content">
+    <div class="eyebrow">Hadal</div>
+    <h2>The Trench Floor</h2>
+    <p>Challenger Deep, 10,994 m. Deeper than Everest is tall. Fewer people have been here than have walked on the Moon.</p>
+    <div class="range">10,994 M · MAXIMUM DEPTH</div>
+  </div>
+</section>
+
+<footer>
+  <p class="mono">You surfaced. Scroll back up any time.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
